@@ -2,7 +2,7 @@
 
 Aplicativo veterinário em **um único arquivo HTML**, feito para o celular e para funcionar **sem internet** depois de baixado. Sem conta, sem senha, sem servidor: os dados ficam no aparelho de quem usa.
 
-![Infográfico do aplicativo](infografico-vet-app.png)
+![Vet App](banner-vet-app.png)
 
 ## Como usar
 
