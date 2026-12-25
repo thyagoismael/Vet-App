@@ -1,12 +1,12 @@
-# Vet App — Caixa de Ferramentas da Bruna
+# Vet App
 
 Aplicativo veterinário em **um único arquivo HTML**, feito para o celular e para funcionar **sem internet** depois de baixado. Sem conta, sem senha, sem servidor: os dados ficam no aparelho de quem usa.
 
-![Infográfico do aplicativo](infografico-da-bruna.png)
+![Infográfico do aplicativo](infografico-vet-app.png)
 
 ## Como usar
 
-1. Baixe [`presente-da-bruna.html`](presente-da-bruna.html).
+1. Baixe [`vet-app.html`](vet-app.html).
 2. Abra o arquivo com o navegador do celular (Chrome, por exemplo). Se um aplicativo de mensagens mostrar código ou tela estranha, abra pela pasta de arquivos baixados e escolha o navegador.
 3. Pronto: depois de baixado, funciona sem internet. Vale fixar o arquivo ou criar um atalho na tela inicial.
 

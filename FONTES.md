@@ -3,7 +3,7 @@
 Pesquisa feita em 25 de dezembro de 2026. O arquivo funciona sem internet; as fontes ficam registradas aqui e nomeadas dentro das ferramentas.
 
 ## Regra central
-Nenhuma dose de fármaco embutida. A Bruna digita dose, concentração, alvo e plano das referências dela; o arquivo faz a conta, mostra unidades e etapas, e pede conferência na bula/formulário. Escopo: cães e gatos. As fórmulas não se transferem com segurança para cavalos, ruminantes, aves, coelhos ou exóticos.
+Nenhuma dose de fármaco embutida. A usuária digita dose, concentração, alvo e plano das referências dela; o arquivo faz a conta, mostra unidades e etapas, e pede conferência na bula/formulário. Escopo: cães e gatos. As fórmulas não se transferem com segurança para cavalos, ruminantes, aves, coelhos ou exóticos.
 
 ## Fontes principais
 - AAHA, Diretrizes de Fluidoterapia para Cães e Gatos, 2024 — manutenção (três métodos, nenhum superior), déficit, equipo, sobrecarga.

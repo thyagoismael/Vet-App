@@ -1,12 +1,12 @@
-# Caixa de Ferramentas da Bruna — documentação completa
+# Vet App — documentação completa
 
 Documento de contexto para gerar imagens e textos sobre o aplicativo. Tudo o que está aqui descreve o arquivo como ele é; nada deve ser acrescentado por imaginação.
 
 ## 1. O presente
 
-- **Nome:** Caixa de Ferramentas da Bruna.
-- **O que é:** um aplicativo em um único arquivo HTML (`presente-da-bruna.html`, cerca de 330 KB), feito para abrir no celular e funcionar sem internet depois de baixado.
-- **Para quem:** Bruna, estudante de Medicina Veterinária, que se forma em 2027. Ela ainda não é médica-veterinária registrada; nenhum texto ou imagem deve chamá-la de doutora nem implicar que ela já exerce a profissão como responsável.
+- **Nome:** Vet App.
+- **O que é:** um aplicativo em um único arquivo HTML (`vet-app.html`, cerca de 330 KB), feito para abrir no celular e funcionar sem internet depois de baixado.
+- **Para quem:** estudante de Medicina Veterinária, que se forma em 2027. Ela ainda não é médica-veterinária registrada; nenhum texto ou imagem deve chamá-la de doutora nem implicar que ela já exerce a profissão como responsável.
 - **De quem:** do irmão dela.
 - **Para que serve:** uso diário o ano inteiro — na reta final da faculdade, no estágio e, depois, nos primeiros atendimentos. Não é um presente temático de data comemorativa: o aplicativo não tem tema de Natal, não tem carta nem dedicatória.
 - **Como ela recebe:** pelo WhatsApp, como documento; baixa e abre com o navegador do celular (Chrome, por exemplo).
@@ -117,7 +117,7 @@ Uso: acompanhar a entrega do arquivo a ela. É um cartão, não um anúncio.
 Textos exatos que podem aparecer, e nenhum outro:
 
 - `Para minha irmã`
-- `Caixa de Ferramentas da Bruna`
+- `Vet App`
 
 ### Prompt para colar no ChatGPT
 
@@ -130,7 +130,7 @@ Composição: no centro, uma caixa de ferramentas aberta, desenhada em linha fin
 
 Texto, somente estes dois, em português brasileiro, tipografia sem serifa, tinta #040F0F, ortografia exata:
 - No topo, grande: "Para minha irmã"
-- Embaixo da ilustração, menor: "Caixa de Ferramentas da Bruna"
+- Embaixo da ilustração, menor: "Vet App"
 
 Não escreva nenhuma outra palavra, letra, número, logotipo ou marca d'água. Sem tema de Natal, sem Papai Noel, sem árvore, sem neve, sem guirlanda, sem laço de presente gigante, sem pessoas, sem jaleco, sem estetoscópio, sem emoji, sem fotografia. Estilo calmo, adulto e afetuoso, como a capa de um caderno bem feito.
 ```
@@ -141,7 +141,7 @@ Uso: mostrar a ela, de uma vez, o que o aplicativo faz e por que é útil. Forma
 
 Textos exatos que podem aparecer, e nenhum outro:
 
-- Título: `Caixa de Ferramentas da Bruna`
+- Título: `Vet App`
 - Subtítulo: `Um arquivo só. Sem internet. No seu celular.`
 - Bloco 1: `Calcular sem errar` — `Dose, fluidos, ração, infusão e mais, com a fórmula à mostra`
 - Bloco 2: `Não esquecer de ninguém` — `Vacina, vermífugo e retorno aparecem na tela da semana`
@@ -159,7 +159,7 @@ Crie um infográfico vertical no formato 9:16, formato de tela de celular, sobre
 Paleta restrita a quatro cores e tons derivados: verdigris #009A80, branco #FFFFFF, tinta #040F0F e jato #2D3A3A. Cartões de cada bloco em verdigris bem claro sobre o fundo branco. Sem outras cores, sem degradê.
 
 Estrutura, nesta ordem:
-1. Título grande em tinta, no topo: "Caixa de Ferramentas da Bruna"
+1. Título grande em tinta, no topo: "Vet App"
 2. Subtítulo menor em jato: "Um arquivo só. Sem internet. No seu celular."
 3. Seis blocos empilhados, cada um com um ícone de linha fina verdigris à esquerda (calculadora; calendário com patinha; balão de conversa; carteira; livro aberto; capelo de formatura), um título curto em tinta e uma linha de explicação em jato. Os textos exatos dos blocos são:
    - "Calcular sem errar" / "Dose, fluidos, ração, infusão e mais, com a fórmula à mostra"

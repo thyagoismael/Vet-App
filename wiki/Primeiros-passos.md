@@ -1,6 +1,6 @@
 # Primeiros passos
 
-1. Baixe o arquivo `presente-da-bruna.html`.
+1. Baixe o arquivo `vet-app.html`.
 2. Abra com o navegador do celular (Chrome, por exemplo). Se o WhatsApp mostrar um monte de código ou uma tela estranha, é o celular escolhendo o aplicativo errado: abra a pasta de arquivos baixados, toque no arquivo e escolha o navegador.
 3. Depois de baixado, funciona sem internet.
 
