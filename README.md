@@ -44,7 +44,6 @@ Os dados ficam no aparelho e no navegador de quem usa; o arquivo não envia nada
 - [DOCUMENTACAO.md](DOCUMENTACAO.md) — descrição completa de todas as funções, limites e identidade visual.
 - [FONTES.md](FONTES.md) — fontes clínicas e decisões de segurança.
 - [wiki/](wiki/) — páginas de ajuda: primeiros passos, calculadoras, pacientes e lembretes, mensagens e orçamento, cópia de segurança.
-- [manuais/](manuais/) — manuais de instrução em PDF, para guardar no celular ou imprimir.
 
 ## Identidade visual
 
